@@ -68,6 +68,9 @@ header.open nav a{padding:14px 0;font-size:17px;border-bottom:1px solid var(--li
     <nav aria-label="Main">
       <a href="#services" data-i18n="nav_sv">Services</a>
       <a href="#how" data-i18n="nav_how">How we work</a>
+      <a href="#icar" data-i18n="nav_icar">iCar</a>
+      <a href="#research" data-i18n="nav_rs">Research</a>
+      <a href="#news" data-i18n="nav_nw">News</a>
       <a href="#contact" data-i18n="nav_ct">Contact</a>
     </nav>
     <div class="right"><div id="langs" dir="ltr" role="group" aria-label="Language"><button type="button" data-l="nl">NL</button><button type="button" data-l="en">EN</button><button type="button" data-l="ar">عربي</button></div><button id="menu" type="button" aria-label="Menu" aria-expanded="false"><span></span></button></div>
@@ -93,7 +96,7 @@ html[lang=ar] .hero h1{line-height:1.3;letter-spacing:0}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="kicker" data-i18n="kicker">Engineering company · The Netherlands</p>
+      <p class="kicker" data-i18n="kicker">Engineering company · Helmond, The Netherlands</p>
       <h1 data-i18n="h1">Automated transport and storage systems, engineered from concept to operation.</h1>
       <p class="lead" data-i18n="lead">We design and deliver automated transport systems for smart cities and municipalities, and automated storage and retrieval systems for industrial applications.</p>
       <a class="cta" href="#contact" data-i18n="cta">Get in touch</a>
@@ -135,7 +138,7 @@ html[lang=ar] h2{line-height:1.35;letter-spacing:0}
   <div class="wrap">
     <h2 data-i18n="sv_h">What we do</h2>
     <div class="cards">
-      <div class="card"><h3 data-i18n="sv1_h">Smart city transport</h3><p data-i18n="sv1_p">Automated passenger transport systems for municipalities and urban environments, from planning and engineering to system delivery.</p></div>
+      <div class="card"><h3 data-i18n="sv1_h">Smart city transport</h3><p data-i18n="sv1_p">Automated transport systems for people and goods in municipalities and urban environments, from planning and engineering to system delivery.</p></div>
       <div class="card"><h3 data-i18n="sv2_h">Automated storage</h3><p data-i18n="sv2_p">Automated storage and retrieval systems (AS/RS) designed around your facility, operational requirements and material flow.</p></div>
       <div class="card"><h3 data-i18n="sv4_h">Engineering consulting and project delivery</h3><p data-i18n="sv4_p">Engineering studies, system design, simulation and integrated project delivery, from initial requirements to implementation.</p></div>
       <div class="card"><h3 data-i18n="sv5_h">Operation, maintenance and support</h3><p data-i18n="sv5_p">Operational monitoring, maintenance and technical support for the systems we deliver, under agreed service and warranty terms. Coverage and duration are agreed for each project.</p></div>
@@ -180,15 +183,83 @@ html[lang=ar] .badge{letter-spacing:0}
     <h2 data-i18n="pr_h">Projects under development</h2>
     <p class="prj-intro" data-i18n="pr_p">Our current work is engineering development. Neither system is commercially operational yet.</p>
     <div class="cards prj">
-      <article class="card"><span class="badge" data-i18n="prj_b">In development</span><h3 data-i18n="prj1_h">iCar – Automated Urban Transport System</h3><p data-i18n="prj1_p">A concept for an automated urban passenger transport system, currently in engineering development: system layout, vehicle design and feasibility studies.</p></article>
+      <article class="card"><span class="badge" data-i18n="prj_b">In development</span><h3 data-i18n="prj1_h">iCar – Automated Urban Transport System</h3><p data-i18n="prj1_p">An automated urban transport system for people and goods, in engineering development since 2019: system layout, vehicle design and feasibility studies. <a href="#icar">More about iCar →</a></p></article>
       <article class="card"><span class="badge" data-i18n="prj_b2">In development</span><h3 data-i18n="prj2_h">Automated Storage &amp; Retrieval Systems (AS/RS)</h3><p data-i18n="prj2_p">Engineering development of automated storage and retrieval solutions for industrial and logistics applications.</p></article>
     </div>
+  </div>
+</section>
+
+<style>
+#icar h2,#research h2,#news h2{font-size:clamp(24px,4.4vw,32px);margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:44em}
+.gal{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 26px}
+@media (min-width:760px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.gal figcaption{font-size:13px;color:var(--muted);padding:8px 12px}
+.pts{display:grid;grid-template-columns:1fr;gap:14px;list-style:none;padding:0;margin:0}
+@media (min-width:760px){.pts{grid-template-columns:1fr 1fr}}
+.pts li{border-inline-start:3px solid var(--accent);padding-inline-start:14px}
+.pts h3{margin:0 0 4px;font-size:18px}.pts p{margin:0;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);margin:20px 0 0}
+.tl{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.tl li{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start;border-bottom:1px solid var(--line);padding-bottom:12px}
+.tl time{font-weight:600;color:var(--accent)}.tl p{margin:0}
+.cta2{display:inline-block;margin-top:22px}
+.li{display:inline-block;margin-top:12px;color:var(--muted)}
+</style>
+<section id="icar">
+  <div class="wrap">
+    <span class="badge" data-i18n="ic_b">In development since 2019</span>
+    <h2 data-i18n="ic_h">iCar – automated urban transport for people and goods</h2>
+    <p class="sub" data-i18n="ic_p">Small automated vehicles run on their own elevated guideway, separated from street traffic and without crossings with the road. Each vehicle travels directly from the departure station to the destination, without changing vehicles and without intermediate stops.</p>
+    <div class="gal">
+      <figure><img src="img/icar-1.jpg" alt="iCar vehicle on an elevated guideway in an Amsterdam street" loading="lazy" width="1344" height="756"><figcaption data-i18n="ic_f">Artist impression – Amsterdam</figcaption></figure>
+      <figure><img src="img/icar-2.jpg" alt="iCar line above a city street in the evening" loading="lazy" width="1344" height="756"><figcaption data-i18n="ic_f2">Artist impression – Amsterdam</figcaption></figure>
+      <figure><img src="img/icar-3.jpg" alt="iCar guideway on columns along a canal" loading="lazy" width="1344" height="756"><figcaption data-i18n="ic_f3">Artist impression – Amsterdam</figcaption></figure>
+      <figure><img src="img/icar-4.jpg" alt="iCar line above a canal quay" loading="lazy" width="1344" height="756"><figcaption data-i18n="ic_f4">Artist impression – Amsterdam</figcaption></figure>
+    </div>
+    <ul class="pts">
+      <li><h3 data-i18n="ic1_h">People and goods</h3><p data-i18n="ic1_p">Passenger vehicles and cargo vehicles share the same mechanical base. Parcels can be sent and received automatically through dedicated stations.</p></li>
+      <li><h3 data-i18n="ic2_h">City Brain</h3><p data-i18n="ic2_p">A central control system dispatches the vehicles, reserves their routes and handles faults across the network.</p></li>
+      <li><h3 data-i18n="ic3_h">No demolition</h3><p data-i18n="ic3_p">The guideway has a small cross-section and can run above the pavement, along the middle of the road or above traffic on columns.</p></li>
+      <li><h3 data-i18n="ic4_h">Next step: a 1:5 prototype</h3><p data-i18n="ic4_p">The digital engineering design is at an advanced stage. The next step is a 1:5 scale model on a closed test track, together with a university partner.</p></li>
+    </ul>
+    <p class="note" data-i18n="ic_n">Images are artist impressions. iCar is in engineering development and is not yet in operation.</p>
+  </div>
+</section>
+<section id="research">
+  <div class="wrap">
+    <div class="panel">
+      <h2 data-i18n="rs_h">For universities and researchers</h2>
+      <p data-i18n="rs_p">We are looking for academic partners in the Netherlands to work with us on iCar. Possible topics for student projects and theses:</p>
+      <ul class="pts" style="margin-top:14px">
+        <li><p data-i18n="rs1">Building and testing the 1:5 scale prototype and test track</p></li>
+        <li><p data-i18n="rs2">City Brain: control software, route reservation and network simulation</p></li>
+        <li><p data-i18n="rs3">Detailed electrical design: wiring, power distribution and control</p></li>
+        <li><p data-i18n="rs4">Structural analysis of the guideway, columns and foundations</p></li>
+        <li><p data-i18n="rs5">Network modelling for Amsterdam: demand, capacity and scheduling</p></li>
+        <li><p data-i18n="rs6">Energy, safety and reliability studies</p></li>
+      </ul>
+      <p style="margin-top:14px" data-i18n="rs_p2">A research collaboration proposal is available on request. Technical details are shared after a non-disclosure agreement.</p>
+      <a class="cta cta2" href="mailto:info@nodevia.nl?subject=iCar%20research%20collaboration" data-i18n="rs_cta">Request the proposal</a>
+    </div>
+  </div>
+</section>
+<section id="news">
+  <div class="wrap">
+    <h2 data-i18n="nw_h">News</h2>
+    <ul class="tl">
+      <li><time data-i18n="nw1_d">Dec 2026</time><p data-i18n="nw1">Research collaboration proposal for Dutch universities completed: engineering feasibility and a 1:5 scale prototype.</p></li>
+      <li><time data-i18n="nw2_d">Dec 2026</time><p data-i18n="nw2">Nodevia is being established in Helmond, the Netherlands.</p></li>
+      <li><time data-i18n="nw3_d">2019</time><p data-i18n="nw3">Start of development of the iCar system.</p></li>
+    </ul>
   </div>
 </section>
 <section>
   <div class="wrap duo">
     <div class="col">
-      <h2 data-i18n="nl_h">Based in the Netherlands</h2>
+      <h2 data-i18n="nl_h">Based in Helmond, the Netherlands</h2>
       <p data-i18n="nl_p">We are developing engineering solutions for municipalities and industrial clients in the Netherlands and across Europe.</p>
     </div>
   </div>
@@ -209,6 +280,7 @@ html[lang=ar] .badge{letter-spacing:0}
       <h2 data-i18n="ct_h">Get in touch</h2>
       <p data-i18n="ct_p">Write to us at</p>
       <a class="mail" dir="ltr" href="mailto:info@nodevia.nl">info@nodevia.nl</a>
+      <a class="li" href="https://www.linkedin.com/company/icar-nl" target="_blank" rel="noopener" data-i18n="ct_li">Nodevia on LinkedIn</a>
     </div>
   </div>
 </section>
@@ -219,7 +291,7 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);f
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
 footer .est{flex-basis:100%;margin:0}
 </style>
-<footer><div class="wrap"><span><span class="nm">Nodevia</span> · <span data-i18n="foot">Automated Transport &amp; Storage Systems · The Netherlands</span></span><span>© 2026</span><p class="est" data-i18n="est">Nodevia is being established. Company registration is in progress.</p></div></footer>
+<footer><div class="wrap"><span><span class="nm">Nodevia</span> · <span data-i18n="foot">Automated Transport &amp; Storage Systems · Helmond, The Netherlands</span></span><span>© 2026</span><p class="est" data-i18n="est">Nodevia is being established. Company registration is in progress.</p></div></footer>
 
 <script>
 (function(){
@@ -228,12 +300,12 @@ footer .est{flex-basis:100%;margin:0}
 
   var AR={
     nav_sv:"خدماتنا", nav_how:"كيف نعمل", nav_ct:"تواصل",
-    kicker:"شركة هندسية · هولندا",
+    kicker:"شركة هندسية · هلموند، هولندا",
     h1:"أنظمة نقل وتخزين آلية، مهندسة من الفكرة حتى التشغيل.",
     lead:"نصمم وننفذ أنظمة نقل آلية للمدن الذكية والبلديات، وأنظمة تخزين واسترجاع آلية للتطبيقات الصناعية.",
     cta:"تواصل معنا",
     sv_h:"ماذا نقدم",
-    sv1_h:"نقل المدن الذكية", sv1_p:"أنظمة نقل آلية للركاب للبلديات والبيئات الحضرية، من التخطيط والهندسة حتى تسليم النظام.",
+    sv1_h:"نقل المدن الذكية", sv1_p:"أنظمة نقل آلية للأشخاص والبضائع للبلديات والبيئات الحضرية، من التخطيط والهندسة حتى تسليم النظام.",
     sv2_h:"التخزين الآلي", sv2_p:"أنظمة تخزين واسترجاع آلية (AS/RS) مصممة حول منشأتك ومتطلبات التشغيل وتدفق المواد.",
     sv4_h:"الاستشارات الهندسية وتنفيذ المشاريع", sv4_p:"دراسات هندسية وتصميم أنظمة ومحاكاة وتنفيذ متكامل، من المتطلبات الأولية حتى التطبيق.",
     sv5_h:"التشغيل والصيانة والدعم", sv5_p:"مراقبة التشغيل والصيانة والدعم الفني للأنظمة التي نسلّمها، بموجب شروط خدمة وضمان متفق عليها. التغطية والمدة تُحدَّد لكل مشروع.",
@@ -242,20 +314,57 @@ footer .est{flex-basis:100%;margin:0}
     h2_h:"نحاكي", h2_p:"نبني نموذجاً للنظام المقترح ونقيّم أداءه قبل التنفيذ.",
     h3_h:"نصمم وننفذ", h3_p:"نطوّر التصميم الهندسي وننسّق التسليم والتطبيق.",
     h4_h:"نشغّل ونصون", h4_p:"نقدّم دعماً تشغيلياً ومراقبة وصيانة متفقاً عليها طوال فترة الخدمة.",
-    pr_h:"مشاريع قيد التطوير", pr_p:"عملنا الحالي هو تطوير هندسي. لا يعمل أيٌّ من النظامين تجارياً حتى الآن.", prj_b:"قيد التطوير", prj_b2:"قيد التطوير", prj1_h:"iCar – نظام نقل حضري آلي", prj1_p:"مفهوم لنظام آلي لنقل الركاب داخل المدن، قيد التطوير الهندسي حالياً: تخطيط النظام وتصميم المركبة ودراسات الجدوى.", prj2_h:"أنظمة التخزين والاسترجاع الآلية (AS/RS)", prj2_p:"تطوير هندسي لحلول تخزين واسترجاع آلية للتطبيقات الصناعية واللوجستية.",
-    nl_h:"مقرنا في هولندا", nl_p:"نطوّر حلولاً هندسية للبلديات والعملاء الصناعيين في هولندا وأوروبا.",
+    pr_h:"مشاريع قيد التطوير", pr_p:"عملنا الحالي هو تطوير هندسي. لا يعمل أيٌّ من النظامين تجارياً حتى الآن.", prj_b:"قيد التطوير", prj_b2:"قيد التطوير", prj1_h:"iCar – نظام نقل حضري آلي", prj1_p:"نظام نقل حضري آلي للأشخاص والبضائع، قيد التطوير الهندسي منذ 2019: تخطيط النظام وتصميم المركبة ودراسات الجدوى. <a href=\"#icar\">المزيد عن iCar ←</a>", prj2_h:"أنظمة التخزين والاسترجاع الآلية (AS/RS)", prj2_p:"تطوير هندسي لحلول تخزين واسترجاع آلية للتطبيقات الصناعية واللوجستية.",
+    nl_h:"مقرنا في هلموند، هولندا", nl_p:"نطوّر حلولاً هندسية للبلديات والعملاء الصناعيين في هولندا وأوروبا.",
     ct_h:"تواصل معنا", ct_p:"راسلونا على",
-    foot:"أنظمة النقل والتخزين الآلية · هولندا",
-    est:"شركة Nodevia قيد التأسيس. إجراءات تسجيل الشركة جارية."
+    foot:"أنظمة النقل والتخزين الآلية · هلموند، هولندا",
+    est:"شركة Nodevia قيد التأسيس. إجراءات تسجيل الشركة جارية.",
+    nav_icar:"iCar",
+    nav_rs:"البحث",
+    nav_nw:"الأخبار",
+    ic_b:"قيد التطوير منذ 2019",
+    ic_h:"iCar – نقل حضري آلي للأشخاص والبضائع",
+    ic_p:"مركبات آلية صغيرة تسير على مسار مرفوع خاص بها، منفصل عن حركة الشارع ودون تقاطعات مع الطريق. تنتقل كل مركبة مباشرة من محطة الانطلاق إلى محطة الوصول، دون تبديل المركبة ودون توقفات وسيطة.",
+    ic_f:"تصوّر فني – أمستردام",
+    ic_f2:"تصوّر فني – أمستردام",
+    ic_f3:"تصوّر فني – أمستردام",
+    ic_f4:"تصوّر فني – أمستردام",
+    ic1_h:"أشخاص وبضائع",
+    ic1_p:"مركبات الركاب ومركبات البضائع على الأساس الميكانيكي نفسه. ويمكن إرسال الطرود واستلامها آلياً عبر محطات مخصصة.",
+    ic2_h:"دماغ المدينة",
+    ic2_p:"منظومة تحكم مركزية توزّع المركبات وتحجز مساراتها وتتعامل مع الأعطال في الشبكة كلها.",
+    ic3_h:"دون أي هدم",
+    ic3_p:"المسار صغير المقطع، ويمكن أن يمر فوق الرصيف أو في منتصف الطريق أو فوق السيارات على أعمدة.",
+    ic4_h:"الخطوة التالية: نموذج 1:5",
+    ic4_p:"وصل التصميم الهندسي الرقمي إلى مرحلة متقدمة. الخطوة التالية نموذج بمقياس 1:5 على مسار اختبار مغلق، بالتعاون مع جامعة شريكة.",
+    ic_n:"الصور تصوّرات فنية. iCar قيد التطوير الهندسي ولا يعمل تشغيلياً بعد.",
+    rs_h:"للجامعات والباحثين",
+    rs_p:"نبحث عن شركاء أكاديميين في هولندا للعمل معنا على iCar. مواضيع ممكنة لمشاريع الطلاب ورسائل التخرج:",
+    rs1:"بناء واختبار النموذج بمقياس 1:5 ومسار الاختبار",
+    rs2:"دماغ المدينة: برمجيات التحكم وحجز المسارات ومحاكاة الشبكة",
+    rs3:"التصميم الكهربائي التفصيلي: التوصيلات وتوزيع الطاقة والتحكم",
+    rs4:"التحليل الإنشائي للمسار والأعمدة والأساسات",
+    rs5:"نمذجة شبكة أمستردام: الطلب والسعة والجدولة",
+    rs6:"دراسات الطاقة والسلامة والموثوقية",
+    rs_p2:"مقترح التعاون البحثي متاح عند الطلب. تُشارك التفاصيل التقنية بعد توقيع اتفاقية سرية.",
+    rs_cta:"اطلب المقترح",
+    nw_h:"الأخبار",
+    nw1_d:"كانون الأول 2026",
+    nw1:"اكتمال مقترح التعاون البحثي للجامعات الهولندية: الجدوى الهندسية ونموذج بمقياس 1:5.",
+    nw2_d:"كانون الأول 2026",
+    nw2:"تأسيس Nodevia في هلموند، هولندا (قيد التأسيس).",
+    nw3_d:"2019",
+    nw3:"بدء تطوير منظومة iCar.",
+    ct_li:"Nodevia على LinkedIn"
   };
   var NL={
     nav_sv:"Diensten", nav_how:"Werkwijze", nav_ct:"Contact",
-    kicker:"Ingenieursbureau · Nederland",
+    kicker:"Ingenieursbureau · Helmond, Nederland",
     h1:"Geautomatiseerde transport- en opslagsystemen, ontworpen van concept tot exploitatie.",
     lead:"Wij ontwerpen en realiseren geautomatiseerde transportsystemen voor slimme steden en gemeenten, en geautomatiseerde opslag- en ophaalsystemen voor industriële toepassingen.",
     cta:"Neem contact op",
     sv_h:"Wat wij doen",
-    sv1_h:"Transport voor slimme steden", sv1_p:"Geautomatiseerde personenvervoersystemen voor gemeenten en stedelijke omgevingen, van planning en engineering tot oplevering van het systeem.",
+    sv1_h:"Transport voor slimme steden", sv1_p:"Geautomatiseerde vervoersystemen voor personen en goederen voor gemeenten en stedelijke omgevingen, van planning en engineering tot oplevering van het systeem.",
     sv2_h:"Geautomatiseerde opslag", sv2_p:"Geautomatiseerde opslag- en ophaalsystemen (AS/RS), ontworpen rond uw locatie, operationele eisen en materiaalstroom.",
     sv4_h:"Engineeringadvies en projectrealisatie", sv4_p:"Technische studies, systeemontwerp, simulatie en integrale projectrealisatie, van de eerste eisen tot de implementatie.",
     sv5_h:"Exploitatie, onderhoud en ondersteuning", sv5_p:"Operationele monitoring, onderhoud en technische ondersteuning voor de systemen die wij leveren, volgens afgesproken service- en garantievoorwaarden. Dekking en looptijd worden per project afgesproken.",
@@ -264,11 +373,48 @@ footer .est{flex-basis:100%;margin:0}
     h2_h:"Simuleren", h2_p:"Wij modelleren het voorgestelde systeem en evalueren de prestaties vóór de implementatie.",
     h3_h:"Ontwerpen en realiseren", h3_p:"Wij werken het technisch ontwerp uit en coördineren de levering en implementatie.",
     h4_h:"Exploiteren en onderhouden", h4_p:"Wij bieden afgesproken operationele ondersteuning, monitoring en onderhoud gedurende de serviceperiode.",
-    pr_h:"Projecten in ontwikkeling", pr_p:"Ons huidige werk is technische ontwikkeling. Geen van beide systemen is al commercieel in gebruik.", prj_b:"In ontwikkeling", prj_b2:"In ontwikkeling", prj1_h:"iCar – Geautomatiseerd stedelijk transportsysteem", prj1_p:"Een concept voor een geautomatiseerd stedelijk personenvervoersysteem, momenteel in technische ontwikkeling: systeemopzet, voertuigontwerp en haalbaarheidsstudies.", prj2_h:"Geautomatiseerde opslag- en ophaalsystemen (AS/RS)", prj2_p:"Technische ontwikkeling van geautomatiseerde opslag- en ophaaloplossingen voor industriële en logistieke toepassingen.",
-    nl_h:"Gevestigd in Nederland", nl_p:"Wij ontwikkelen technische oplossingen voor gemeenten en industriële klanten in Nederland en de rest van Europa.",
+    pr_h:"Projecten in ontwikkeling", pr_p:"Ons huidige werk is technische ontwikkeling. Geen van beide systemen is al commercieel in gebruik.", prj_b:"In ontwikkeling", prj_b2:"In ontwikkeling", prj1_h:"iCar – Geautomatiseerd stedelijk transportsysteem", prj1_p:"Een geautomatiseerd stedelijk vervoersysteem voor personen en goederen, sinds 2019 in technische ontwikkeling: systeemopzet, voertuigontwerp en haalbaarheidsstudies. <a href=\"#icar\">Meer over iCar →</a>", prj2_h:"Geautomatiseerde opslag- en ophaalsystemen (AS/RS)", prj2_p:"Technische ontwikkeling van geautomatiseerde opslag- en ophaaloplossingen voor industriële en logistieke toepassingen.",
+    nl_h:"Gevestigd in Helmond, Nederland", nl_p:"Wij ontwikkelen technische oplossingen voor gemeenten en industriële klanten in Nederland en de rest van Europa.",
     ct_h:"Neem contact op", ct_p:"Mail ons op",
-    foot:"Geautomatiseerde transport- en opslagsystemen · Nederland",
-    est:"Nodevia is in oprichting. De inschrijving van het bedrijf is in behandeling."
+    foot:"Geautomatiseerde transport- en opslagsystemen · Helmond, Nederland",
+    est:"Nodevia is in oprichting. De inschrijving van het bedrijf is in behandeling.",
+    nav_icar:"iCar",
+    nav_rs:"Onderzoek",
+    nav_nw:"Nieuws",
+    ic_b:"In ontwikkeling sinds 2019",
+    ic_h:"iCar – geautomatiseerd stadsvervoer voor personen en goederen",
+    ic_p:"Kleine geautomatiseerde voertuigen rijden over een eigen, verhoogde baan, los van het straatverkeer en zonder kruisingen met de weg. Elk voertuig rijdt rechtstreeks van het vertrek- naar het bestemmingsstation, zonder overstappen en zonder tussenstops.",
+    ic_f:"Artist impression – Amsterdam",
+    ic_f2:"Artist impression – Amsterdam",
+    ic_f3:"Artist impression – Amsterdam",
+    ic_f4:"Artist impression – Amsterdam",
+    ic1_h:"Personen en goederen",
+    ic1_p:"Personen- en vrachtvoertuigen delen dezelfde mechanische basis. Pakketten kunnen automatisch worden verzonden en ontvangen via speciale stations.",
+    ic2_h:"City Brain",
+    ic2_p:"Een centraal besturingssysteem zet de voertuigen in, reserveert hun routes en handelt storingen in het hele netwerk af.",
+    ic3_h:"Geen sloop",
+    ic3_p:"De baan heeft een kleine doorsnede en kan boven het trottoir, in het midden van de weg of op kolommen boven het verkeer lopen.",
+    ic4_h:"Volgende stap: een prototype op schaal 1:5",
+    ic4_p:"Het digitale technische ontwerp is in een vergevorderd stadium. De volgende stap is een schaalmodel 1:5 op een gesloten testbaan, samen met een universitaire partner.",
+    ic_n:"De afbeeldingen zijn artist impressions. iCar is in technische ontwikkeling en nog niet in gebruik.",
+    rs_h:"Voor universiteiten en onderzoekers",
+    rs_p:"Wij zoeken academische partners in Nederland om samen aan iCar te werken. Mogelijke onderwerpen voor studentenprojecten en afstudeeropdrachten:",
+    rs1:"Bouwen en testen van het prototype op schaal 1:5 en de testbaan",
+    rs2:"City Brain: besturingssoftware, routereservering en netwerksimulatie",
+    rs3:"Gedetailleerd elektrisch ontwerp: bekabeling, energieverdeling en besturing",
+    rs4:"Constructieve analyse van de baan, kolommen en funderingen",
+    rs5:"Netwerkmodellering voor Amsterdam: vraag, capaciteit en dienstregeling",
+    rs6:"Studies naar energie, veiligheid en betrouwbaarheid",
+    rs_p2:"Een voorstel voor onderzoekssamenwerking is op aanvraag beschikbaar. Technische details worden gedeeld na een geheimhoudingsovereenkomst.",
+    rs_cta:"Vraag het voorstel aan",
+    nw_h:"Nieuws",
+    nw1_d:"dec 2026",
+    nw1:"Voorstel voor onderzoekssamenwerking met Nederlandse universiteiten afgerond: technische haalbaarheid en een prototype op schaal 1:5.",
+    nw2_d:"dec 2026",
+    nw2:"Nodevia wordt opgericht in Helmond, Nederland.",
+    nw3_d:"2019",
+    nw3:"Start van de ontwikkeling van het iCar-systeem.",
+    ct_li:"Nodevia op LinkedIn"
   };
   var els=[].slice.call(document.querySelectorAll('[data-i18n]'));
   els.forEach(function(e){e.setAttribute('data-en',e.innerHTML);});
